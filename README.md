@@ -2,11 +2,11 @@
 
 Onchain data analyst with 5+ years in DeFi. I turn wallet and transaction data into answers that protocol teams can act on, and I currently work with [Team1](https://www.team1.network/), the global Avalanche community, as an ecosystem analyst.
 
-- Hundreds of dashboards shipped on Flipside, Dune and Snowflake
+- 700+ dashboards shipped across Flipside, Dune, MetricsDAO and other platforms
 - 30+ DeFi protocols and L1/L2 ecosystems analyzed
 - Ranked #1 among Avalanche ambassadors in Flipside's Analyst Matching Program
 
-[![Ali3N: onchain data analyst for Avalanche and DeFi](https://ali3n110.github.io/assets/og.png?v=2)](https://ali3n110.github.io/)
+[![Ali3N: onchain data analyst for Avalanche and DeFi](https://ali3n110.github.io/assets/og.png?v=3)](https://ali3n110.github.io/)
 
 **Portfolio: [ali3n110.github.io](https://ali3n110.github.io/)**
 
