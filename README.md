@@ -1,14 +1,32 @@
 # Ali3N
 
-Onchain data analyst and a member of [Team1](https://www.team1.network/), the global Avalanche community. I ask one question about Avalanche, then build the page that answers it every day.
+Onchain data analyst with 5+ years in DeFi. I turn wallet and transaction data into answers that protocol teams can act on, and I currently work with [Team1](https://www.team1.network/), the global Avalanche community, as an ecosystem analyst.
 
-[![Ali3N: Avalanche data, one question at a time](https://ali3n110.github.io/assets/og.png)](https://ali3n110.github.io/)
+- Hundreds of dashboards shipped on Flipside, Dune and Snowflake
+- 30+ DeFi protocols and L1/L2 ecosystems analyzed
+- Ranked #1 among Avalanche ambassadors in Flipside's Analyst Matching Program
+
+[![Ali3N: onchain data analyst for Avalanche and DeFi](https://ali3n110.github.io/assets/og.png?v=2)](https://ali3n110.github.io/)
 
 **Portfolio: [ali3n110.github.io](https://ali3n110.github.io/)**
 
-## Dashboards
+## Experience
 
-Free to use, refreshed daily and checked before they are published. The source code of each one is public.
+| When | Role |
+|---|---|
+| July 2026 to now | Ecosystem analyst, Team1 |
+| 2022 to now | Independent onchain analyst, Freelance |
+| March to June 2026 | Product analyst, Stable Jack |
+| 2021 to 2026 | Onchain analyst and Avalanche ambassador, Flipside |
+| 2023 to 2024 | Onchain analyst, MetricsDAO |
+
+**Selected protocols and teams:** Ava Labs, Aave, BENQI, Dexalot, LFJ, Pharaoh, Blackhole, Avant Protocol, Pangolin, The Arena, Stable Jack
+
+**Tools:** SQL, Python, Dune, Snowflake, dbt, The Graph, Nansen, Glassnode, DefiLlama, Tableau, Power BI
+
+## Recent work, running live
+
+A selection of my newest dashboards, each on its own data pipeline and refreshed daily. Earlier work: [42 dashboards and 385 queries on Dune](https://dune.com/alik110). My Flipside dashboards went offline when the platform shut down.
 
 ### The network
 
