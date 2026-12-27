@@ -1,6 +1,6 @@
 # Ali3N
 
-Onchain data analyst. I ask one question about Avalanche, then build the page that answers it every day.
+Onchain data analyst and a member of [Team1](https://www.team1.network/), the global Avalanche community. I ask one question about Avalanche, then build the page that answers it every day.
 
 [![Ali3N: Avalanche data, one question at a time](https://ali3n110.github.io/assets/og.png)](https://ali3n110.github.io/)
 
@@ -39,4 +39,4 @@ Free to use, refreshed daily and checked before they are published. The source c
 
 X: [@0x_Ali3N](https://x.com/0x_Ali3N)
 
-Independent work. Not affiliated with Ava Labs, the Avalanche Foundation or the protocols covered. Not financial advice.
+The dashboards are my own work and do not speak for Team1, Ava Labs, the Avalanche Foundation or the protocols covered. Nothing here is financial advice.
